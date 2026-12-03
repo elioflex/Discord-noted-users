@@ -82,8 +82,8 @@ const LAST = ("alder bramwell castellan dovey ellery fenwick garrity hollis iver
 
 /** What a note actually looks like: short, personal, sometimes two lines. */
 const NOTES = [
-    "fake mute",
-    "27/11/2004",
+    "plays in the same tournament, keep it short",
+    "same timezone, good for a quick game",
     "met in the design server, do not ping while term is on",
     "trade pending\nconfirm it before the reset",
     "asked about the mod tools, follow up after the update",
