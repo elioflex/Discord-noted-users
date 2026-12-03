@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NotedUsers — settings</title>
+<link rel="stylesheet" href="discord.css">
+<link rel="stylesheet" href="noted-users.css">
+</head>
+<body>
+<!--
+  The plugin settings modal (title, description, tags, Authors, then the plugin's
+  own list) as Equicord draws it: the gear icon of the plugin card opens this.
+  Every string below is copied from plugins/NotedUsers.tsx and its metadata, so
+  the picture cannot promise a control that does not exist. The tags are the
+  plugin's own tags, and the author is the account declared in the source.
+-->
+<div class="app" style="filter:brightness(.35)">
+    <div class="rail"></div>
+    <div class="sidebar"><div class="channels"></div></div>
+    <div class="chat"><div class="chat-header"></div></div>
+    <div class="members"></div>
+</div>
+
+<div class="overlay">
+    <div class="modal" style="max-height:none;width:900px;top:24px;transform:translateX(-50%)">
+        <div class="modal-header">
+            <div class="name">NotedUsers</div>
+            <div class="close">&#10005;</div>
+        </div>
+        <div class="modal-subtitle">Every user you have written a note on, with the note, in one list &mdash; click one to open their profile</div>
+
+        <div style="padding-top:12px">
+            <div class="tags">
+                <span class="tag">Utility</span>
+                <span class="tag">Friends</span>
+            </div>
+        </div>
+
+        <div class="modal-body">
+            <div class="section-title">Authors</div>
+            <div class="authors">
+                <div class="who">
+                    <dc-avatar seed="author" size="32"></dc-avatar>
+                    <span>kal</span>
+                </div>
+            </div>
+
+            <div class="section-title">Settings</div>
+
+            <!-- OptionType.COMPONENT: the plugin's own NotedUsersPage -->
+            <div style="display:flex;flex-direction:column;gap:8px;min-height:160px">
+                <div class="toolbar">
+                    <input class="input" placeholder="Filter by name, username or note&hellip;">
+                    <button class="btn">Refresh</button>
+                </div>
+
+                <div class="status">24 notes</div>
+
+                <div class="notes">
+                    <dc-note peer="0"></dc-note>
+                    <dc-note peer="1"></dc-note>
+                    <dc-note peer="2"></dc-note>
+                    <dc-note peer="3"></dc-note>
+                    <dc-note peer="4"></dc-note>
+                    <dc-note peer="5" hovered></dc-note>
+                    <dc-note peer="6"></dc-note>
+                    <dc-note peer="7"></dc-note>
+                    <dc-note peer="8"></dc-note>
+                    <dc-note peer="9" loading></dc-note>
+                </div>
+
+                <div class="foot">
+                    Click a row to open that user's profile. Notes are read from your own account
+                    and never leave the client.
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="fake-data.js"></script>
+</body>
+</html>

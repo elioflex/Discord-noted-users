@@ -1,0 +1,38 @@
+{
+    "name": "vencord-noted-users",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Every user you have written a Discord note on, with the note, in one list — click one to open their profile. A Vencord and Equicord userplugin that reads the notes from your own account: no bot, no token.",
+    "keywords": [
+        "vencord",
+        "vencord-plugin",
+        "vencord-userplugin",
+        "equicord",
+        "equicord-plugin",
+        "discord",
+        "discord-notes",
+        "userplugin",
+        "typescript"
+    ],
+    "license": "GPL-3.0-or-later",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/elioflex/Discord-noted-users.git"
+    },
+    "homepage": "https://github.com/elioflex/Discord-noted-users#readme",
+    "bugs": {
+        "url": "https://github.com/elioflex/Discord-noted-users/issues"
+    },
+    "scripts": {
+        "sync": "./dev.sh sync",
+        "build": "./dev.sh build",
+        "reload": "./dev.sh reload",
+        "restart": "./dev.sh restart",
+        "logs": "./dev.sh logs",
+        "cycle": "./dev.sh cycle",
+        "screenshots": "./tools/screenshots.sh"
+    },
+    "engines": {
+        "node": ">=18"
+    }
+}

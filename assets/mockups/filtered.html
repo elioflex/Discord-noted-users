@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NotedUsers — filtered</title>
+<link rel="stylesheet" href="discord.css">
+<link rel="stylesheet" href="noted-users.css">
+</head>
+<body style="background:var(--background-primary)">
+<!--
+  Close-up of the same list with a filter typed in: the filter matches display
+  names, usernames, notes and user ids, and the status line says how many notes
+  there are in total and how many match. Both numbers are generated here, like
+  every other row in the mockups.
+-->
+<div style="display:flex;flex-direction:column;gap:8px;padding:16px;width:840px">
+    <div class="toolbar">
+        <input class="input" value="trade">
+        <button class="btn">Refresh</button>
+    </div>
+
+    <div class="status">24 notes &middot; 2 matching</div>
+
+    <div class="notes">
+        <dc-note peer="3" hovered></dc-note>
+        <dc-note peer="7"></dc-note>
+    </div>
+
+    <div class="foot">
+        Click a row to open that user's profile. Notes are read from your own account
+        and never leave the client.
+    </div>
+</div>
+<script src="fake-data.js"></script>
+</body>
+</html>

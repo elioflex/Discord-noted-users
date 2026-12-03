@@ -1,0 +1,122 @@
+/* ============================================================================
+   The plugin's own list, styled from its settings component.
+   ----------------------------------------------------------------------------
+   Everything here mirrors plugins/NotedUsers.tsx: the toolbar (filter + Refresh),
+   the status line, and one card per noted user. Colours come from discord.css,
+   which recreates Discord's dark theme, so the shot reads as the real client.
+   ========================================================================== */
+
+.tags {
+    display: flex;
+    gap: 8px;
+    padding: 0 16px 16px;
+}
+
+.tag {
+    border: 1px solid var(--background-modifier-accent);
+    border-radius: 999px;
+    color: var(--text-normal);
+    font-size: 12px;
+    padding: 3px 10px;
+}
+
+/* the option row that holds the component: a label, then the list */
+.toolbar {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.toolbar .input {
+    flex: 1 1 200px;
+    min-width: 0;
+}
+
+.status {
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.notes {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+/* one row: avatar, then name / @username / id, then the note */
+.note {
+    align-items: flex-start;
+    background: var(--background-secondary);
+    border: 1px solid var(--background-modifier-accent);
+    border-radius: 4px;
+    display: flex;
+    gap: 10px;
+    padding: 8px 10px;
+}
+
+.note.hover {
+    background: var(--background-modifier-hover);
+}
+
+.note .avatar {
+    border-radius: 50%;
+    flex: 0 0 auto;
+}
+
+.note .avatar.empty {
+    align-items: center;
+    background: var(--background-modifier-accent);
+    color: var(--text-muted);
+    display: flex;
+    font-size: 13px;
+    height: 32px;
+    justify-content: center;
+    width: 32px;
+}
+
+.note .who {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.note .line {
+    align-items: baseline;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.note .name {
+    color: var(--header-primary, var(--text-bright));
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.note .muted {
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.note .id {
+    color: var(--text-muted);
+    font-family: var(--font-code);
+    font-size: 11px;
+    opacity: .7;
+}
+
+.note .body {
+    color: var(--text-normal);
+    font-size: 13px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.foot {
+    color: var(--text-muted);
+    font-size: 11px;
+}
